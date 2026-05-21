@@ -1,0 +1,120 @@
+/* ─── Footer Layout ─────────────────────────────────────────── */
+.footer {
+  background: #f7f7f7;
+  border-top: 1px solid #ebebeb;
+  padding: 3rem 2rem 0;
+  margin-top: 4rem;
+}
+
+/* ─── Links Section ─────────────────────────────────────────── */
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #ebebeb;
+}
+
+.footer-column-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer-link-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-link {
+  font-size: 13px;
+  color: #484848;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: #1a1a1a;
+  text-decoration: underline;
+}
+
+/* ─── Copyright Bar ─────────────────────────────────────────── */
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 0;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-copyright {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #484848;
+  flex-wrap: wrap;
+}
+
+.footer-dot {
+  color: #aaaaaa;
+}
+
+.footer-bottom-link {
+  font-size: 13px;
+  color: #484848;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-bottom-link:hover {
+  text-decoration: underline;
+  color: #1a1a1a;
+}
+
+/* ─── Right Side ────────────────────────────────────────────── */
+.footer-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* ─── Selectors ─────────────────────────────────────────────── */
+.footer-selector {
+  padding: 8px 12px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #484848;
+  background: #ffffff;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.footer-selector:hover {
+  border-color: #aaaaaa;
+}
+
+/* ─── Social Links ──────────────────────────────────────────── */
+.footer-social {
+  display: flex;
+  gap: 12px;
+}
+
+.social-link {
+  font-size: 20px;
+  text-decoration: none;
+  transition: transform 0.2s;
+  display: inline-block;
+}
+
+.social-link:hover {
+  transform: scale(1.2);
+}

@@ -1,0 +1,241 @@
+/* ─── Main Layout ───────────────────────────────────────────── */
+.listings-main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* ─── Header ────────────────────────────────────────────────── */
+.listings-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.listings-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 4px;
+}
+
+.listings-header p {
+  font-size: 14px;
+  color: #717171;
+  margin: 0;
+}
+
+/* ─── Buttons ───────────────────────────────────────────────── */
+.btn-primary {
+  background: #FF385C;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #e0314f;
+}
+
+.btn-edit {
+  background: #f7f7f7;
+  color: #484848;
+  padding: 7px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.btn-edit:hover {
+  background: #ebebeb;
+}
+
+.btn-delete {
+  background: #fff0f0;
+  color: #e53935;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-delete:hover {
+  background: #ffcdd2;
+}
+
+/* ─── Feedback Banners ──────────────────────────────────────── */
+.success-banner {
+  background: #f0fff4;
+  border: 1px solid #b2dfdb;
+  color: #2e7d32;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 1rem;
+}
+
+.error-banner {
+  background: #fff0f0;
+  border: 1px solid #ffcdd2;
+  color: #c62828;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 1rem;
+}
+
+/* ─── Loading ───────────────────────────────────────────────── */
+.loading {
+  text-align: center;
+  padding: 3rem;
+  color: #717171;
+  font-size: 16px;
+}
+
+/* ─── Empty State ───────────────────────────────────────────── */
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.empty-state span {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.empty-state h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 0.5rem;
+}
+
+.empty-state p {
+  font-size: 14px;
+  color: #717171;
+  margin: 0 0 1.5rem;
+}
+
+/* ─── Listings Grid ─────────────────────────────────────────── */
+.listings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.listing-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.listing-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* ─── Listing Image ─────────────────────────────────────────── */
+.listing-image {
+  position: relative;
+  height: 200px;
+  background: #f0f0f0;
+  overflow: hidden;
+}
+
+.listing-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  background: #f7f7f7;
+}
+
+.listing-type {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+/* ─── Listing Details ───────────────────────────────────────── */
+.listing-details {
+  padding: 1rem;
+}
+
+.listing-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.listing-location {
+  font-size: 13px;
+  color: #717171;
+  margin: 0 0 10px;
+}
+
+.listing-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 13px;
+  color: #484848;
+  margin-bottom: 12px;
+}
+
+.listing-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #ebebeb;
+  padding-top: 10px;
+}
+
+.listing-price {
+  font-size: 14px;
+  color: #484848;
+}
+
+.listing-price strong {
+  color: #1a1a1a;
+  font-size: 16px;
+}
+
+.listing-actions {
+  display: flex;
+  gap: 8px;
+}
